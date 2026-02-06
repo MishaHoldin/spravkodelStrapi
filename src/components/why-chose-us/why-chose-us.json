@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_why_chose_us_why_choseuses",
+  "info": {
+    "displayName": "WhyChoseUs"
+  },
+  "options": {},
+  "attributes": {
+    "card": {
+      "type": "component",
+      "component": "workflow.card",
+      "repeatable": true
+    },
+    "title": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

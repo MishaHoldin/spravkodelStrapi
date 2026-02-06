@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_workflow_cards",
+  "info": {
+    "displayName": "card"
+  },
+  "options": {},
+  "attributes": {
+    "img": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "cardTitle": {
+      "type": "string"
+    },
+    "cardSubtitle": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

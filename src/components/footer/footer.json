@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_footer_footers",
+  "info": {
+    "displayName": "footer"
+  },
+  "options": {},
+  "attributes": {
+    "logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "title": {
+      "type": "string"
+    },
+    "docs": {
+      "type": "text"
+    },
+    "contacts": {
+      "type": "string"
+    },
+    "address": {
+      "type": "string"
+    },
+    "worktime": {
+      "type": "blocks"
+    },
+    "fullname": {
+      "type": "text"
+    },
+    "rigths": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

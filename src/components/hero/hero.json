@@ -1,0 +1,41 @@
+{
+  "collectionName": "components_hero_heroes",
+  "info": {
+    "displayName": "Hero"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "info": {
+      "type": "component",
+      "component": "hero.info",
+      "repeatable": true
+    },
+    "btns": {
+      "type": "component",
+      "component": "hero.btns",
+      "repeatable": false
+    },
+    "btns2": {
+      "type": "component",
+      "component": "hero.btns",
+      "repeatable": false
+    },
+    "mainImage": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}

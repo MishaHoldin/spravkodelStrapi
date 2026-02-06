@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_reviews_reviews",
+  "info": {
+    "displayName": "reviews"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "card": {
+      "type": "component",
+      "component": "reviews.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}

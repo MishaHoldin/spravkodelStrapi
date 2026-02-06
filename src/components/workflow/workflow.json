@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_workflow_workflows",
+  "info": {
+    "displayName": "workflow"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "card": {
+      "type": "component",
+      "component": "workflow.card",
+      "repeatable": true
+    }
+  },
+  "config": {}
+}
